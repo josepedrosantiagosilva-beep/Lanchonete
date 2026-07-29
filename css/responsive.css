@@ -1,0 +1,45 @@
+/* =========================================================
+   CASA DA PIZZA — AJUSTES RESPONSIVOS (320px–480px)
+   ========================================================= */
+
+/* Telas bem estreitas (iPhone SE, Android compactos) */
+@media (max-width: 359px) {
+  .hero-title { font-size: 22px; }
+  .product-thumb { width: 66px; height: 66px; font-size: 28px; }
+  .product-name { font-size: 13.5px; }
+  .float-cart-bar { width: calc(100% - var(--space-4)); }
+  .sheet-title { font-size: 16px; }
+}
+
+/* Telas maiores que 480px (tablets/desktop): app fica centralizado
+   com uma "moldura" para reforçar a sensação de app mobile */
+@media (min-width: 501px) {
+  body {
+    background: var(--color-bg);
+  }
+  #app {
+    border-left: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+    min-height: 100vh;
+    box-shadow: 0 0 60px rgba(0, 0, 0, 0.5);
+  }
+  .float-cart-bar,
+  .sheet,
+  .overlay {
+    max-width: var(--app-max-width);
+  }
+}
+
+/* Telas curtas (altura pequena): reduz respiro vertical do hero */
+@media (max-height: 640px) {
+  .hero { padding-top: var(--space-4); padding-bottom: var(--space-4); }
+  .sheet { max-height: 92vh; }
+}
+
+/* Touch targets confortáveis em qualquer tamanho */
+@media (pointer: coarse) {
+  .add-btn, .icon-btn, .qty-control button, .sheet-close {
+    min-width: 34px;
+    min-height: 34px;
+  }
+}

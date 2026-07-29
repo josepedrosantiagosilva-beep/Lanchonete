@@ -1,0 +1,92 @@
+/* =========================================================
+   CASA DA PIZZA — DESIGN TOKENS
+   Paleta: vermelho tomate + carvão + branco quente + âmbar
+   ========================================================= */
+:root {
+  --color-bg: #171310;
+  --color-surface: #211B17;
+  --color-surface-alt: #2A231E;
+  --color-surface-elevated: #32281F;
+
+  --color-primary: #E3402B;
+  --color-primary-dark: #B62E1D;
+  --color-primary-light: #FF6B4E;
+
+  --color-accent: #F2A93B;
+  --color-accent-dark: #D18C1F;
+
+  --color-text: #F7F1E8;
+  --color-text-muted: #B8AA9C;
+  --color-text-faint: #8A7C6E;
+  --color-border: #3A2F26;
+
+  --color-success: #4CAF6D;
+  --color-danger: #E3402B;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-full: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 4px 20px rgba(227, 64, 43, 0.35);
+
+  --color-header-bg: rgba(23, 19, 16, 0.92);
+  --color-hero-top: #201811;
+
+  --app-max-width: 550px;
+  --header-height: 60px;
+  --floatbar-height: 68px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+/* =========================================================
+   TEMA CLARO
+   Ativado quando <html data-theme="light">.
+   Mantém os mesmos nomes de variável — todo o resto do CSS
+   já funciona sem alterações porque só consome var(--cor-x).
+   ========================================================= */
+:root[data-theme='light'] {
+  --color-bg: #FBF6EF;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F3ECE1;
+  --color-surface-elevated: #EAE1D2;
+
+  --color-primary: #E3402B;
+  --color-primary-dark: #B62E1D;
+  --color-primary-light: #FF6B4E;
+
+  --color-accent: #D18C1F;
+  --color-accent-dark: #A96F14;
+
+  --color-text: #26201A;
+  --color-text-muted: #6E6053;
+  --color-text-faint: #8F8272;
+  --color-border: #E4D9C7;
+
+  --color-success: #2F9E56;
+  --color-danger: #E3402B;
+
+  --shadow-sm: 0 2px 8px rgba(38, 32, 26, 0.08);
+  --shadow-md: 0 8px 24px rgba(38, 32, 26, 0.12);
+  --shadow-lg: 0 16px 40px rgba(38, 32, 26, 0.16);
+  --shadow-glow: 0 4px 20px rgba(227, 64, 43, 0.25);
+
+  --color-header-bg: rgba(251, 246, 239, 0.92);
+  --color-hero-top: #F1E6D3;
+}
